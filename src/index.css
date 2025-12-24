@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root{
+  --color-secondary : "#132440"
+}
+
+*{
+  font-family: 'Inter', "Plus Jakarta Sans", 'Figtree', sans-serif;
+}
